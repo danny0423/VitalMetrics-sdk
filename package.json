@@ -1,0 +1,24 @@
+{
+  "name": "@vitalmetrics/sdk",
+  "version": "1.0.0",
+  "description": "VitalMetrics Web Performance SDK",
+  "type": "module",
+  "main": "dist/sdk.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "web-vitals": "^3.5.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.2.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-typescript": "^11.1.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.9.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.4.0"
+  }
+}
